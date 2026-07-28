@@ -1,0 +1,86 @@
+{
+  "mass_spring_damper": {
+    "A": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        -13.333333333333334,
+        -1.4666666666666668
+      ]
+    ],
+    "B": [
+      [
+        0.0
+      ],
+      [
+        0.6666666666666666
+      ]
+    ],
+    "C_position": [
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "D": [
+      [
+        0.0
+      ]
+    ],
+    "transfer_function_numerator": [
+      0.6666666666666666
+    ],
+    "transfer_function_denominator": [
+      1.0,
+      1.4666666666666668,
+      13.333333333333334
+    ],
+    "poles_from_state_space": [
+      "(-0.7333333333333334+3.577087580079016j)",
+      "(-0.7333333333333334-3.577087580079016j)"
+    ],
+    "zeros": [
+      "3002399751580336.0"
+    ],
+    "dc_gain_analytical": 0.05,
+    "dc_gain_from_transfer_function": 0.049999999999999996,
+    "natural_frequency_rad_s": 3.6514837167011076,
+    "damping_ratio": 0.20083160441856093,
+    "controllability_rank": 2,
+    "observability_rank": 2,
+    "state_dimension": 2,
+    "step_ode_vs_tf_rmse": 0.00038457721897513033,
+    "step_ode_vs_ss_rmse": 0.0003845772189752043,
+    "step_tf_vs_ss_max_abs_error": 3.164135620181696e-15,
+    "impulse_tf_vs_ss_rmse": 4.7550255363096405e-17,
+    "arbitrary_ode_vs_ss_rmse": 0.0001539602969112527
+  },
+  "dc_motor": {
+    "A": [
+      [
+        -4.0,
+        -0.2
+      ],
+      [
+        5.0,
+        -1.0
+      ]
+    ],
+    "B": [
+      [
+        2.0
+      ],
+      [
+        0.0
+      ]
+    ],
+    "poles": [
+      "-3.618033988749895",
+      "-1.381966011250105"
+    ],
+    "current_ode_vs_tf_rmse": 0.004909257364575079,
+    "speed_ode_vs_tf_rmse": 0.009997901747724827
+  }
+}

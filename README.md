@@ -10,9 +10,7 @@
 
 ---
 
-## README Formatting
 
-All equations are written inside plain-text code blocks so they display correctly on GitHub.
 
 ---
 
